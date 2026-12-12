@@ -3,8 +3,8 @@
 export const TERMS_EN = `# Nataku Terms and Conditions of Service
 
 **Effective:** 28 September 2026
-**Last updated:** 22 October 2026
-**Version:** 1.0
+**Last updated:** 12 December 2026
+**Version:** 1.1
 
 ## 1. Parties and Acceptance
 
@@ -69,7 +69,7 @@ We grant you a personal, limited, non-exclusive, non-transferable, and revocable
 
 ### 8.1 Pricing and billing
 
-The On Track plan is billed on a recurring basis at Rp26,000 per month and the Level Up plan at Rp49,000 per month, automatically through your Google Play account payment method (GoPay, DANA, OVO, Play Balance, debit/credit card). Google Play processes billing within 24 hours before the active subscription cycle ends. Prices include tax as required by applicable regulations.
+The On Track plan is billed on a recurring basis at Rp26,000 per month and the Level Up plan at Rp49,000 per month, automatically through your Google Play account payment method (GoPay, DANA, OVO, Play Balance, debit/credit card). On iPhone and iPad, the plan is billed to your Apple Account through the App Store when the purchase is confirmed. Google Play processes billing within 24 hours before the active subscription cycle ends. Prices include tax as required by applicable regulations.
 
 ### 8.2 Price changes
 
@@ -77,7 +77,7 @@ Price changes will be announced in advance in line with Google Play policy, and 
 
 ### 8.3 Cancellation
 
-You can cancel automatic renewal at any time without penalty: open the Google Play Store, choose Subscriptions, choose the Nataku plan you subscribe to (On Track or Level Up), then tap Cancel subscription. Uninstalling the app or deleting your account does not automatically cancel your subscription.
+You can cancel automatic renewal at any time without penalty: open the Google Play Store, choose Subscriptions, choose the Nataku plan you subscribe to (On Track or Level Up), then tap Cancel subscription. On iPhone and iPad, open Settings, tap your name, choose Subscriptions, choose Nataku, and tap Cancel Subscription at least 24 hours before the current period ends to avoid renewal. Uninstalling the app or deleting your account does not automatically cancel your subscription.
 
 ### 8.4 Access after cancellation
 
@@ -85,7 +85,7 @@ Paid features keep working normally until the end of the current billing period.
 
 ### 8.5 48-hour refund
 
-Refund requests made within the first 48 hours after the transaction is debited are processed centrally by the Google Play Refund Center. After 48 hours, payments are non-refundable (not refundable on a pro-rata basis), unless required by Indonesian consumer protection regulations or applicable Google Play policy, or if a billing error occurs on our side (for example, double billing).
+Refund requests made within the first 48 hours after the transaction is debited are processed centrally by the Google Play Refund Center. After 48 hours, payments are non-refundable (not refundable on a pro-rata basis), unless required by Indonesian consumer protection regulations or applicable Google Play policy, or if a billing error occurs on our side (for example, double billing). Refunds for purchases made through the App Store are handled by Apple under Apple's own policy (reportaproblem.apple.com).
 
 ## 9. Availability and Limitation of Liability
 
