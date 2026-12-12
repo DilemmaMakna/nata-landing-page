@@ -3,8 +3,8 @@
 export const PRIVACY_EN = `# Nataku Privacy Policy
 
 **Effective:** 28 September 2026
-**Last updated:** 15 November 2026
-**Version:** 1.1
+**Last updated:** 12 December 2026
+**Version:** 1.2
 
 ## 1. Introduction and Identity of the Data Controller
 
@@ -34,7 +34,7 @@ We process personal data in accordance with Indonesian Law No. 27 of 2022 on Per
 
 - Task and habit completion frequency (streaks).
 - Productivity Score calculated from your activity.
-- Subscription status data (active plan and end date). We do not store your card number or digital wallet credentials, because payments are processed by Google Play.
+- Subscription status data (active plan and end date). We do not store your card number or digital wallet credentials, because payments are processed by Google Play or the Apple App Store.
 
 ### 2.3 Technical data
 
@@ -50,12 +50,16 @@ We do not ask for specific categories of personal data (such as health, biometri
 If you sign in with Google or connect Google Calendar and Google Tasks, we request the following permissions from Google, only for the features you use:
 
 - openid, email, and basic profile (name and profile picture) to sign you in and create your account. Scopes: openid, email, profile.
-- https://www.googleapis.com/auth/calendar.events to read, create, and change events in your Google Calendar, at your request.
-- https://www.googleapis.com/auth/tasks to read, create, and change tasks in your Google Tasks, at your request.
+- https://www.googleapis.com/auth/calendar.events to read, create, change, and delete events in your Google Calendar, at your request.
+- https://www.googleapis.com/auth/tasks to read, create, change, and delete tasks in your Google Tasks, at your request.
 
 We only take the Google data needed to show and sync the schedules and tasks you choose. We do not use this data for advertising, we do not sell it, we do not use it to build profiles for other parties, and we do not use it to train artificial intelligence or machine learning models. Our use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
 
 You can revoke access at any time at https://myaccount.google.com/permissions. Once access is revoked, syncing stops. Google data already stored on our servers is deleted together with your account, as described in section 6.
+
+### 2.6 Data from your Apple account
+
+If you sign in with Apple on iPhone or iPad, Apple gives us your Apple account identifier, and your name and email address if you allow it. You can choose to hide your email, in which case Apple gives us a private relay address. We use this data only to sign you in and to create and manage your account, and we do not use it for advertising or sell it. You can revoke access in your iPhone or iPad Settings, under your name, Sign in with Apple. Account data is deleted together with your account, as described in section 6.
 
 ## 3. Purposes and Basis of Processing
 
@@ -79,7 +83,7 @@ We only engage the service providers (data processors) needed to run the Service
 
 - Cloud infrastructure and hosting providers (Oracle Cloud and Google Cloud).
 - WhatsApp messaging provider (WhatsApp Business Platform / Meta or an official intermediary provider) to deliver reminders.
-- Google Play Billing for payments and subscriptions.
+- Google Play Billing and the Apple App Store (In-App Purchase) for payments and subscriptions.
 - Transactional email provider for account verification.
 - Google Firebase Cloud Messaging to send push notifications to your device. Task titles, reminder content, and task identifiers are sent through this service.
 - Sentry for application error and performance monitoring.
